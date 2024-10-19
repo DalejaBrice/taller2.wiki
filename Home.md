@@ -27,6 +27,7 @@ Analizar la salida en consola
 
 Paso 6: Ejecutar el comando
 git add .
+
 ![image](https://github.com/user-attachments/assets/4013694f-4551-4e07-9158-b1dc7218c96a)
 
 
@@ -56,16 +57,19 @@ Creado por <ubicar su usuario de github>
 Paso 11: Ejecutar el comando
 git add .
 En esta circunstacia el comando git add sería opcional; pues, no hay archivos nuevos que gestionar, solo archivos modificados.
+
 ![image](https://github.com/user-attachments/assets/a7671b47-830d-4e8c-a2be-1d159605080d)
 
 
 Paso 12: Ejecutar el comando
 git commit -a -m "segundo commit"
+
 ![image](https://github.com/user-attachments/assets/2b0d3abd-4eaf-401f-b6b1-5f2a871dc6b1)
 
 
 Paso 13: Ejecutar el comando
 git push
+
 ![image](https://github.com/user-attachments/assets/897a769c-5e8f-4cda-9dd1-fa2a4938a25f)
 
 
@@ -97,6 +101,7 @@ Analizar la salida en consola
 
 Paso 19: Ejecutar el comando
 git add .
+
 ![image](https://github.com/user-attachments/assets/f8c0084a-67c9-42a1-ab97-44ed16f3180e)
 
 
@@ -107,7 +112,10 @@ git commit -a -m "tercer commit, trabajando con Git y GitHubClassroom"
 
 Paso 21: Ejecutar el comando
 git push
+
 ![image](https://github.com/user-attachments/assets/d7a34c69-ee51-4c1b-95e9-583d36334347)
 
 
 Paso 22: Verificar que el repositorio en su cuenta de github esté actualizado.
+
+![image](https://github.com/user-attachments/assets/6d9f1d71-5914-4986-b063-25a6eab9b759)
